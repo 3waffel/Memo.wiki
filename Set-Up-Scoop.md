@@ -1,16 +1,15 @@
-Scoop 是一个相当便捷的 Windows 平台命令行工具，用于管理各种软件的安装与更新等等。  
-[Scoop on Github](https://github.com/ScoopInstaller/Scoop)
+Scoop 是一个方便好用的 Windows 平台命令行工具，可用于管理各种软件的安装与更新。  
+[Scoop on Github](https://github.com/ScoopInstaller/Scoop)  
+[Scoop official site](https://scoop.sh)
 
-# 配置 Scoop 安装目录环境变量
-
+### 配置
+配置环境变量使 Scoop 和安装的软件都在配置的目录下  
 `$env:SCOOP='D:\Applications\Scoop'`
 
-# 安装与配置
+### 安装
+[Quick Start](https://github.com/ScoopInstaller/Scoop/wiki/Quick-Start)
 
-## 
-
-## 添加软件库
-
+### 添加软件库
 `scoop bucket add <bucketname>`
 
 + main - Default bucket for the most common (mostly CLI) apps
@@ -23,3 +22,5 @@ Scoop 是一个相当便捷的 Windows 平台命令行工具，用于管理各�
 + php - Installers for most versions of PHP
 + versions - Alternative versions of apps found in other buckets
 
+### 常用命令
+`scoop help`
