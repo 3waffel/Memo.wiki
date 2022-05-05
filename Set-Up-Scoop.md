@@ -1,5 +1,3 @@
-# Set Up Scoop on Windows
-
 Scoop 是一个相当便捷的 Windows 平台命令行工具，用于管理各种软件的安装与更新等等。  
 [Scoop on Github](https://github.com/ScoopInstaller/Scoop)
 
