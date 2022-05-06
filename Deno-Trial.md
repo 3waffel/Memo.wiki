@@ -1,11 +1,10 @@
-
 ### Backend App
 + Get `deno`
-+ Get [Denon](https://github.com/denosaurs/denon)
++ Get script runner for `deno` [Velociraptor](https://velociraptor.run/)
 ```
-deno install -qAf --unstable https://deno.land/x/denon/denon.ts
+deno install -qAn vr https://deno.land/x/velociraptor@1.4.0/cli.ts
 ```
-+ Edit `denon` PATH
++ Edit .deno PATH
 + Edit `scripts.yml`
 ```
 denon dev
