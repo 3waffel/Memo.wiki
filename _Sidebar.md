@@ -11,5 +11,5 @@
 </h3>
 
 <h3 align="center">
-  <a>TBC</a>
+  <a>Design Setup</a>
 </h3>
