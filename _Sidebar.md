@@ -1,3 +1,5 @@
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Touhou_Project.svg" style="width: 100%" />
+
 <h3 align="center">
   <a href="https://github.com/3waffel/Memo/wiki#tools-setup">System Setup</a>
 </h3>
