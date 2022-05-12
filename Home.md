@@ -7,6 +7,6 @@ In case I forgor...
 
 + [Set Up NixOS](https://github.com/deutwaffe/Memo/wiki/Set-Up-NixOS)
 
-## Trial
+### Trial
 
 + [Deno Trial](https://github.com/deutwaffe/Memo/wiki/Deno-Trial)
