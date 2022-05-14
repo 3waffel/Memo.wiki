@@ -1,5 +1,5 @@
-## Get NixOS
-[NixOS on WSL2](https://github.com/nix-community/NixOS-WSL)  
+## NixOS
+Get [NixOS on WSL2](https://github.com/nix-community/NixOS-WSL)  
 ```
 wsl --import NixOS .\NixOS\ nixos-wsl-installer.tar.gz --version 2
 ```
@@ -22,22 +22,21 @@ nix-shell '<home-manager>' -A install
 [nixos-vscode-server](https://github.com/msteen/nixos-vscode-server)
 
 ### Troubleshooting
-+ `home-manager` issue  
++ `<home-manager/nixos>` issue  
 ```
 sudo --preserve-env nixos-rebuild switch
 ```
 
-+ `NetworkManager-wait-online.service fails`  
++ `NetworkManager-wait-online.service` fails  
 ```
 systemd.services.NetworkManager-wait-online.enable = false;
 ```
 
-+ Display  
-Set `DISPLAY` env
++ `gnome` display  
+
+  * Set `DISPLAY` env, then set up X Server to [access applications from WSL](https://github.com/microsoft/WSL/issues/4793)  
 ```
 export DISPLAY=`awk '/nameserver / {print $2; exit}' /etc/resolv.conf`:0 
 ```
-Set up X Server
-[access applications from WSL](https://github.com/microsoft/WSL/issues/4793)  
 
 ## Non-NixOS
