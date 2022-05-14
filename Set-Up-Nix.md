@@ -18,6 +18,9 @@ nix-channel --update
 nix-shell '<home-manager>' -A install
 ```
 
+### Enable VSCode Support
+[nixos-vscode-server](https://github.com/msteen/nixos-vscode-server)
+
 ### Troubleshooting
 + `home-manager` issue  
 ```
