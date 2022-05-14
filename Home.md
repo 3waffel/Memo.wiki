@@ -5,7 +5,7 @@ In case I forgor...
 
 + [Set Up Dotfiles](https://github.com/deutwaffe/Memo/wiki/Set-Up-Dotfiles)
 
-+ [Set Up NixOS](https://github.com/deutwaffe/Memo/wiki/Set-Up-NixOS)
++ [Set Up Nix](https://github.com/deutwaffe/Memo/wiki/Set-Up-Nix)
 
 ### Trial
 
