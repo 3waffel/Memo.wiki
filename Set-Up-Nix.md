@@ -31,3 +31,5 @@ sudo --preserve-env nixos-rebuild switch
 ```
 systemd.services.NetworkManager-wait-online.enable = false;
 ```
+
+## Non-NixOS
