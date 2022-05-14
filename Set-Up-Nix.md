@@ -32,4 +32,12 @@ sudo --preserve-env nixos-rebuild switch
 systemd.services.NetworkManager-wait-online.enable = false;
 ```
 
++ Display  
+Set `DISPLAY` env
+```
+export DISPLAY=`awk '/nameserver / {print $2; exit}' /etc/resolv.conf`:0 
+```
+Set up X Server
+[access applications from WSL](https://github.com/microsoft/WSL/issues/4793)  
+
 ## Non-NixOS
