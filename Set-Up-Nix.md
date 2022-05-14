@@ -17,3 +17,14 @@ nix-channel --add https://github.com/nix-community/home-manager/archive/master.t
 nix-channel --update
 nix-shell '<home-manager>' -A install
 ```
+
+### Troubleshooting
++ `home-manager` issue  
+```
+sudo --preserve-env nixos-rebuild switch
+```
+
++ `NetworkManager-wait-online.service fails`  
+```
+systemd.services.NetworkManager-wait-online.enable = false;
+```
