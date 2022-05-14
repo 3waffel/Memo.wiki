@@ -1,0 +1,19 @@
+## Get NixOS
+[NixOS on WSL2](https://github.com/nix-community/NixOS-WSL)  
+```
+wsl --import NixOS .\NixOS\ nixos-wsl-installer.tar.gz --version 2
+```
+[NixOS Cheatsheet](https://nixos.wiki/wiki/Cheatsheet)  
+
+### Bootstrapping
+In case `git` is not installed by default.
+```
+nix-shell -p git
+```
+
+### Install `home-manager`
+```
+nix-channel --add https://github.com/nix-community/home-manager/archive/master.tar.gz home-manager
+nix-channel --update
+nix-shell '<home-manager>' -A install
+```
