@@ -13,7 +13,7 @@ ngrok config verify
 + 启动服务
 ```
 ngrok config add-authtoken <authtoken>
-ngrok tcp 22 --region us/eu/au/ap/sa/jp/in
+ngrok tcp 22 --region [us|eu|au|ap|sa|jp|in]
 ```
 
 `uulap` 中文、性价比较高、速度可观  
