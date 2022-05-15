@@ -21,6 +21,11 @@ nix-shell '<home-manager>' -A install
 ### Enable VSCode Support
 [nixos-vscode-server](https://github.com/msteen/nixos-vscode-server)
 
+### Desktop
+WSL on Windows10 doesn't support `Wayland`.  
+Use `X11` instead: [`I3`](https://nixos.wiki/wiki/I3) with 
+[`Xfce`](https://nixos.wiki/wiki/Xfce#Using_as_a_desktop_manager_and_not_a_window_manager)
+
 ### Troubleshooting
 + `<home-manager/nixos>` issue  
 ```
