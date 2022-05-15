@@ -22,12 +22,15 @@ nix-shell '<home-manager>' -A install
 [nixos-vscode-server](https://github.com/msteen/nixos-vscode-server)
 
 ### Desktop
-WSL on Windows10 doesn't support `Wayland`.  
-Use `X11` instead: [`I3`](https://nixos.wiki/wiki/I3) with 
+WSL on Windows10 doesn't support `Wayland` by default. You may need to try 
+[this](https://www.kdab.com/wayland-on-windows/).  
+WSLg, which is for Windows11, comes with Wayland out of the box.   
+
+Or use `X11` instead: [`I3`](https://nixos.wiki/wiki/I3) with 
 [`Xfce`](https://nixos.wiki/wiki/Xfce#Using_as_a_desktop_manager_and_not_a_window_manager)
 
 ### Troubleshooting
-+ `<home-manager/nixos>` issue  
++ `<home-manager/nixos>` missing issue  
 ```
 sudo --preserve-env nixos-rebuild switch
 ```
