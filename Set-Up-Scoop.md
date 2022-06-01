@@ -24,3 +24,6 @@ Scoop 是一个方便好用的 Windows 平台命令行工具，可用于管理�
 
 ### 常用命令
 `scoop help`
+
+### 软件包搜索
+[Scoop Directory](https://rasa.github.io/scoop-directory/)
